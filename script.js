@@ -3,21 +3,21 @@
 const IDEAS = {
   salon: {
     prompt: 'I need a booking app for my salon, so clients stop calling to ask for a time.',
-    name: 'Glow Salon', heading: 'Today’s bookings', action: 'New booking',
+    name: 'Glow Salon', heading: 'Today’s bookings',
     rows: [['10:00', 'Sara, cut and style', 'Confirmed'], ['11:30', 'Hina, colour', 'Waiting', true], ['13:00', 'Maya, treatment', 'Confirmed'], ['15:15', 'Zoe, trim', 'Confirmed']],
     chart: 'Bookings this week', bars: [30, 42, 36, 54, 68, 72, 24], hotBar: 5,
     phone: 'Pick a time for your cut', options: [['10:30', 'Free'], ['12:00', 'Free'], ['14:15', 'Free'], ['16:00', 'Free']], hotOption: 1, cta: 'Book 12:00',
   },
   food: {
     prompt: 'Build an ordering app for my burger place, with live updates from the kitchen.',
-    name: 'Stack Burgers', heading: 'Kitchen orders', action: 'Add item',
+    name: 'Stack Burgers', heading: 'Kitchen orders',
     rows: [['#41', 'Double stack, fries', 'Cooking', true], ['#42', 'Chicken burger, cola', 'Cooking', true], ['#43', 'Veggie stack', 'Ready'], ['#44', 'Kids box, juice', 'Ready']],
     chart: 'Orders by hour', bars: [18, 34, 66, 52, 28, 60, 72], hotBar: 6,
     phone: 'What are you hungry for?', options: [['Double stack', 'Add'], ['Chicken', 'Add'], ['Veggie stack', 'Add'], ['Fries', 'Add']], hotOption: 0, cta: 'View order',
   },
   fitness: {
     prompt: 'Make an app where my gym clients see their plan and I can see who trained.',
-    name: 'Coachline', heading: 'Clients this week', action: 'New plan',
+    name: 'Coachline', heading: 'Clients this week',
     rows: [['Mon', 'Ali, upper body', 'Done'], ['Tue', 'Noor, intervals', 'Done'], ['Wed', 'Sam, leg day', 'Missed', true], ['Thu', 'Iqra, full body', 'Done']],
     chart: 'Workouts completed', bars: [40, 58, 34, 62, 72, 48, 20], hotBar: 4,
     phone: 'Leg day, let’s go', options: [['Squats', '4 × 8'], ['Lunges', '3 × 12'], ['Leg press', '3 × 10'], ['Calf raises', '3 × 15']], hotOption: 0, cta: 'Start workout',
@@ -64,11 +64,13 @@ function showIdea(key) {
     el('li', '', i === idea.hotOption, [el('b', label), el('span', value)])));
   $('#demo-bars').replaceChildren(...idea.bars.map((height, i) => {
     const bar = el('i', '', i === idea.hotBar);
-    bar.style.height = `${height}px`;
+    bar.style.height = `${height / 0.72}%`;
     return bar;
   }));
   typePrompt(idea.prompt);
 }
+
+showIdea('salon');
 
 document.querySelectorAll('[data-idea]').forEach((button) => {
   button.addEventListener('click', () => showIdea(button.dataset.idea));
@@ -84,3 +86,38 @@ $('#contact-form').addEventListener('submit', (event) => {
   $('#form-status').textContent = 'Your email app should open with the message written. Press send there and it reaches me.';
   location.href = `${$('#email-link').href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
+
+// Phone menu
+const menuButton = $('#menu-button');
+function setMenu(open) {
+  $('#menu').classList.toggle('open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+}
+menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+$('#menu').addEventListener('click', (event) => { if (event.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape') setMenu(false); });
+
+// Dark and light theme, remembered for the next visit
+$('#theme').addEventListener('click', () => {
+  const root = document.documentElement;
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  try { localStorage.theme = root.dataset.theme; } catch {}
+});
+
+// Highlight the menu link of the section on screen
+const menuLinks = [...document.querySelectorAll('#menu a')];
+const sections = menuLinks.map((link) => $(link.hash));
+function markSection() {
+  const atBottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+  let current = 0;
+  sections.forEach((section, i) => {
+    if (section.getBoundingClientRect().top < innerHeight * 0.4) current = i;
+  });
+  if (atBottom && scrollY > 0) current = sections.length - 1;
+  menuLinks.forEach((link, i) => {
+    if (i === current) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  });
+}
+addEventListener('scroll', markSection, { passive: true });
+markSection();

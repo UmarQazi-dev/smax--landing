@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Umar | Web apps and mobile apps</title>
   <meta name="description" content="Umar is a vibe coding specialist who builds web apps and mobile apps. Tell him the idea and he’ll build the app.">
-  <meta name="theme-color" content="#F4F8F6">
+  <meta name="theme-color" content="#020A1C">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tell me the idea. I’ll build the app.">
   <meta property="og:description" content="Umar, vibe coding specialist. Web apps and mobile apps.">
@@ -14,186 +14,210 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script>try { if (localStorage.theme === 'light') document.documentElement.dataset.theme = 'light'; } catch {}</script>
   <script src="script.js" defer></script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2BE4F2"/><stop offset="1" stop-color="#1C86F2"/></linearGradient></defs>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16M10 10v10"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h4"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h.01"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20v-6M12 20V9M19 20V4"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10l7 3 3 7zM10 13l4-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/></symbol>
+    <symbol id="i-click" viewBox="0 0 24 24"><path d="m9 9 11 4-5 2-2 5zM4 4l2 2M9 3v2M3 9h2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 1-5L16 4l4 4L9 19zM14 6l4 4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6zM9 12l2 2 4-4"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M9 15c0-6 4-11 11-12-1 7-6 11-12 11M9 15l-3-1 3-5M9 15l1 3 5-3M5 17c-1.5 1-2 4-2 4s3-.5 4-2"/><circle cx="15" cy="9" r="1.5"/></symbol>
+  </svg>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="wrap site-header">
-    <a class="logo" href="#main">Umar</a>
-    <nav aria-label="Main">
-      <a href="#build">What I build</a>
-      <a href="#process">How it works</a>
-      <a href="#examples">Examples</a>
-      <a href="#questions">Questions</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 6v11a7 7 0 0 0 14 0V6" fill="none" stroke="url(#brand)" stroke-width="5.500" stroke-linecap="round"/></svg>Umar</a>
+      <nav id="menu" aria-label="Main">
+        <a href="#home" aria-current="true">Home</a>
+        <a href="#about">About</a>
+        <a href="#examples">Examples</a>
+        <a href="#process">Process</a>
+        <a href="#questions">Questions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-ghost btn-small" href="#contact">Start a project</a>
+      <button class="round" id="theme" type="button" aria-label="Switch between dark and light"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="round menu-button" id="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
   </header>
 
-  <main id="main">
-    <section class="wrap hero">
-      <h1>Tell me the idea.<br>I’ll build the app.</h1>
-      <div class="hero-row">
-        <p>I’m Umar, a vibe coding specialist. I make web apps and mobile apps by steering AI tools in plain language, then testing and refining the result until it’s ready for real people.</p>
+  <main id="main" class="wrap">
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="badge">Vibe coding specialist</p>
+        <h1>Tell me the idea. <span>I’ll build</span> the app.</h1>
+        <p class="lead">I’m <strong>Umar</strong>. I make web apps and mobile apps by steering AI tools in plain language, then testing and refining the result until it’s ready for real people.</p>
         <div class="buttons">
-          <a class="btn btn-dark" href="#contact">Start a project</a>
-          <a class="btn btn-outline" href="#examples">See examples</a>
+          <a class="btn btn-main" href="#examples">See examples <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></a>
+        </div>
+        <div class="social">
+          <a href="https://github.com/UmarQazi-dev" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a href="https://wa.me/12025550147" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></a>
+          <a href="mailto:hello@example.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
         </div>
       </div>
 
       <!-- Sample idea demo. The content for each idea is in script.js. -->
-      <div class="demo" id="demo">
-        <div class="prompt">
-          <span class="cursor" aria-hidden="true"></span>
-          <p id="demo-prompt">I need a booking app for my salon, so clients stop calling to ask for a time.</p>
-        </div>
-        <div class="ideas">
-          <span>Try an idea:</span>
-          <button type="button" data-idea="salon" aria-pressed="true">Salon booking</button>
-          <button type="button" data-idea="food" aria-pressed="false">Food ordering</button>
-          <button type="button" data-idea="fitness" aria-pressed="false">Fitness coaching</button>
-        </div>
-        <div class="screens">
-          <div class="browser">
-            <div class="browser-bar"><strong data-demo="name">Glow Salon</strong><span>Web app</span></div>
-            <div class="browser-body">
-              <div class="browser-title"><strong data-demo="heading">Today’s bookings</strong><span class="tag-action" data-demo="action">New booking</span></div>
-              <ul class="rows" id="demo-rows">
-                <li><b>10:00</b><span>Sara, cut and style</span><em>Confirmed</em></li>
-                <li><b>11:30</b><span>Hina, colour</span><em class="hot">Waiting</em></li>
-                <li><b>13:00</b><span>Maya, treatment</span><em>Confirmed</em></li>
-                <li><b>15:15</b><span>Zoe, trim</span><em>Confirmed</em></li>
-              </ul>
-              <div class="chart">
-                <strong data-demo="chart">Bookings this week</strong>
-                <div class="bars" id="demo-bars" aria-hidden="true"><i style="height:30px"></i><i style="height:42px"></i><i style="height:36px"></i><i style="height:54px"></i><i style="height:68px"></i><i class="hot" style="height:72px"></i><i style="height:24px"></i></div>
-              </div>
-            </div>
-          </div>
-          <div class="phone">
-            <div class="phone-screen">
-              <div class="phone-top"><strong data-demo="name">Glow Salon</strong><span>Mobile app</span></div>
-              <strong class="phone-title" data-demo="phone">Pick a time for your cut</strong>
-              <ul class="options" id="demo-options">
-                <li><b>10:30</b><span>Free</span></li>
-                <li class="hot"><b>12:00</b><span>Free</span></li>
-                <li><b>14:15</b><span>Free</span></li>
-                <li><b>16:00</b><span>Free</span></li>
-              </ul>
-              <span class="phone-cta" data-demo="cta">Book 12:00</span>
-            </div>
+      <div class="stage" id="demo">
+        <div class="orb" aria-hidden="true"></div>
+        <div class="browser">
+          <div class="browser-bar"><strong data-demo="name">Glow Salon</strong><span>Web app</span></div>
+          <div class="browser-body">
+            <strong class="browser-title" data-demo="heading">Today’s bookings</strong>
+            <ul class="rows" id="demo-rows"></ul>
+            <div class="chart"><span data-demo="chart">Bookings this week</span><div class="bars" id="demo-bars" aria-hidden="true"></div></div>
           </div>
         </div>
+        <div class="phone">
+          <div class="phone-top"><strong data-demo="name">Glow Salon</strong><span>Mobile app</span></div>
+          <strong class="phone-title" data-demo="phone">Pick a time for your cut</strong>
+          <ul class="options" id="demo-options"></ul>
+          <span class="phone-cta" data-demo="cta">Book 12:00</span>
+        </div>
+        <div class="ideas" role="group" aria-label="Try an idea">
+          <button type="button" data-idea="salon" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><b>Salon</b><span>booking app</span></button>
+          <button type="button" data-idea="food" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><b>Food</b><span>ordering app</span></button>
+          <button type="button" data-idea="fitness" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg><b>Fitness</b><span>coaching app</span></button>
+        </div>
+        <div class="prompt"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><p id="demo-prompt">I need a booking app for my salon, so clients stop calling to ask for a time.</p></div>
       </div>
     </section>
 
-    <section class="wrap section split">
-      <h2>Vibe coding, minus the guesswork</h2>
-      <div class="prose">
-        <p>Vibe coding means describing software in plain words and letting AI write most of the code. It is fast. Left alone, it also produces apps that look finished and break the first time someone uses them.</p>
-        <p><strong>My job is the part in between.</strong> I turn your idea into clear instructions, catch what the AI gets wrong, and keep going until the app does what you asked for.</p>
-      </div>
-    </section>
+    <div class="row row-about">
+      <section class="card" id="about">
+        <h2><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>About me</h2>
+        <p>Vibe coding means describing software in plain words and letting AI write most of the code. It is fast, but left alone it makes apps that break the first time someone uses them. <strong>My job is the part in between:</strong> clear instructions, catching what the AI gets wrong, and testing until it works.</p>
+        <dl class="facts">
+          <div><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><dt>Name</dt><dd>Umar</dd></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><dt>Work</dt><dd>Vibe coding specialist</dd></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><dt>Email</dt><dd>hello@example.com</dd></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><dt>Builds</dt><dd>Web and mobile apps</dd></div>
+        </dl>
+        <a class="btn btn-ghost btn-small" href="#process">How I work <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </section>
+      <section class="card" id="build">
+        <h2><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>What I build</h2>
+        <ul class="build">
+          <li><span>Booking and ordering systems</span><i></i><b>Web</b></li>
+          <li><span>Dashboards and admin panels</span><i></i><b>Web</b></li>
+          <li><span>Customer portals</span><i></i><b>Web</b></li>
+          <li><span>Apps for shops and services</span><i></i><b>Mobile</b></li>
+          <li><span>Trackers and habit apps</span><i></i><b>Mobile</b></li>
+          <li><span>Community and member apps</span><i></i><b>Mobile</b></li>
+        </ul>
+      </section>
+    </div>
 
-    <section class="wrap section" id="build">
-      <h2>What I build</h2>
-      <div class="services">
-        <article class="service service-dark">
-          <svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64"><rect x="4" y="10" width="56" height="44" rx="7"/><path d="M4 24h56M22 24v30"/></svg>
-          <h3>Web apps</h3>
-          <p>Software that opens in the browser on any device, with nothing to install. A good fit when your team or customers need to log in and get something done.</p>
-          <ul>
-            <li>Booking and ordering systems</li>
-            <li>Dashboards and admin panels</li>
-            <li>Customer portals</li>
-            <li>First versions of a new product</li>
-          </ul>
+    <!-- Stock photos. When you have real projects, swap in your own screenshots and text. -->
+    <section class="card" id="examples">
+      <div class="card-head"><h2><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>Example apps</h2><a href="#contact">Start yours <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      <div class="projects">
+        <article>
+          <div class="shot"><img src="images/web-app.jpg" width="1600" height="900" loading="lazy" alt="Laptop screen showing a dashboard with charts"><span>Web app</span></div>
+          <h3>A dashboard for your business</h3>
+          <p>See orders, bookings or sales in one place, instead of piecing them together from spreadsheets.</p>
+          <ul><li>Orders</li><li>Bookings</li><li>Sales</li></ul>
         </article>
-        <article class="service service-warm">
-          <svg aria-hidden="true" width="36" height="64" viewBox="14 0 36 64"><rect x="16" y="4" width="32" height="56" rx="8"/><path d="M28 50h8"/></svg>
-          <h3>Mobile apps</h3>
-          <p>Apps for the phone in your customer’s pocket. A good fit when people will come back often, or need the camera, location or notifications.</p>
-          <ul>
-            <li>Apps for shops and services</li>
-            <li>Trackers and habit apps</li>
-            <li>Community and member apps</li>
-            <li>Mobile companions to a web app</li>
-          </ul>
+        <article>
+          <div class="shot"><img src="images/mobile-app.jpg" width="1280" height="960" loading="lazy" alt="Hand holding a phone with a spending app open"><span>Mobile app</span></div>
+          <h3>A tracker people open every day</h3>
+          <p>Spending, workouts or habits, logged in a few taps.</p>
+          <ul><li>Spending</li><li>Workouts</li><li>Habits</li></ul>
+        </article>
+        <article>
+          <div class="shot"><img src="images/web-and-mobile.jpg" width="1280" height="960" loading="lazy" alt="Laptop with code on screen beside a phone"><span>Web and mobile</span></div>
+          <h3>One product, two screens</h3>
+          <p>Your team works on a laptop while your customers use their phones.</p>
+          <ul><li>Team side</li><li>Customer side</li></ul>
         </article>
       </div>
     </section>
 
-    <section class="wrap section" id="process">
-      <h2>From idea to live app</h2>
+    <section class="card" id="process">
+      <h2><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg>From idea to live app</h2>
       <ol class="steps">
-        <li><span>1</span><h3>We talk</h3><p>You explain the idea in your own words. I ask who it’s for and what it has to do first.</p></li>
-        <li><span>2</span><h3>You click</h3><p>I build an early version you can open and use, so we discuss a real thing instead of a document.</p></li>
-        <li><span>3</span><h3>We refine</h3><p>You tell me what feels wrong or missing. I change it, test it and send it back.</p></li>
-        <li><span>4</span><h3>It goes live</h3><p>I put the app online or get it ready for the app stores, and show you how to run it.</p></li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div><b>01</b><h3>Talk</h3><p>You explain the idea in your own words.</p></li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></div><b>02</b><h3>Plan</h3><p>We agree what it has to do first, and the price.</p></li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-click"/></svg></div><b>03</b><h3>Try</h3><p>You open an early version and click through it.</p></li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg></div><b>04</b><h3>Refine</h3><p>You say what feels wrong. I change it.</p></li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div><b>05</b><h3>Test</h3><p>I check each part, including wrong inputs.</p></li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-rocket"/></svg></div><b>06</b><h3>Launch</h3><p>It goes online, or gets ready for the app stores.</p></li>
       </ol>
     </section>
 
-    <!-- Stock photos. When you have real projects, swap in your own screenshots and text. -->
-    <section class="wrap section" id="examples">
-      <h2>What I can build for you</h2>
-      <div class="projects">
-        <article class="project project-wide">
-          <img src="images/web-app.jpg" width="1600" height="900" loading="lazy" alt="Laptop screen showing a dashboard with charts">
-          <div><h3>A dashboard for your business</h3><p>See orders, bookings or sales in one place, instead of piecing them together from spreadsheets and messages.</p><strong>Web app</strong></div>
-        </article>
-        <article class="project">
-          <img src="images/mobile-app.jpg" width="1280" height="960" loading="lazy" alt="Hand holding a phone with a spending app open">
-          <div><h3>A tracker people open every day</h3><p>Spending, workouts or habits, logged in a few taps.</p><strong>Mobile app</strong></div>
-        </article>
-        <article class="project">
-          <img src="images/web-and-mobile.jpg" width="1280" height="960" loading="lazy" alt="Laptop with code on screen beside a phone">
-          <div><h3>One product, two screens</h3><p>Your team works on a laptop while your customers use their phones.</p><strong>Web and mobile</strong></div>
-        </article>
-      </div>
-    </section>
+    <div class="row row-questions">
+      <section class="card" id="questions">
+        <h2><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Questions people ask first</h2>
+        <details name="faq" open><summary>What does an app cost?</summary><p>It depends on what the app has to do. After our first talk you get a price for yours, before any work starts.</p></details>
+        <details name="faq"><summary>How long does it take?</summary><p>It depends on the size of the app. We agree on a date for the first version when we talk. Bigger apps are built in stages, so you can use one part while I work on the next.</p></details>
+        <details name="faq"><summary>Is AI-written code good enough for a real business?</summary><p>It can be, when someone checks it. I test each part as it is built, including what happens when people type the wrong thing or lose their connection.</p></details>
+        <details name="faq"><summary>Do I need a web app or a mobile app?</summary><p>Many ideas can start as a web app, because it works on phones and computers alike. If yours needs to live on the home screen, we start with mobile.</p></details>
+        <details name="faq"><summary>I already started something with AI. Can you finish it?</summary><p>Send it over. I’ll look at what you have and tell you whether it is quicker to fix it or start fresh.</p></details>
+      </section>
+      <section class="card">
+        <h2><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>By the numbers</h2>
+        <ul class="numbers">
+          <li><b>6</b><span>Steps from idea to launch</span></li>
+          <li><b>2</b><span>Platforms: web and mobile</span></li>
+          <li><b>1</b><span>Person, start to finish</span></li>
+          <li><b>0</b><span>Technical words needed</span></li>
+        </ul>
+        <p class="note">The person you explain your idea to is the person who builds it. If you can describe what should happen when someone taps a button, we can start.</p>
+        <a class="btn btn-ghost btn-small" href="#contact">Start a project <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </section>
+    </div>
 
-    <section class="wrap section">
-      <div class="about">
-        <h2>One person, start to finish</h2>
-        <p>The person you explain your idea to is the person who builds it. You don’t need to know the technical words. If you can describe what should happen when someone taps a button, we can start.</p>
+    <section class="card contact" id="contact">
+      <div class="pitch">
+        <h2><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>What should we build?</h2>
+        <p>Send me a few lines about your idea: who it’s for and the one thing it must do. That’s enough to begin.</p>
+        <a class="btn btn-main" href="https://wa.me/12025550147">Chat on WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-    </section>
-
-    <section class="wrap section faq" id="questions">
-      <h2>Questions people ask first</h2>
-      <div class="faq-list">
-        <details open><summary>What does an app cost?</summary><p>It depends on what the app has to do. After our first talk you get a price for yours, before any work starts.</p></details>
-        <details><summary>How long does it take?</summary><p>It depends on the size of the app. We agree on a date for the first version when we talk. Bigger apps are built in stages, so you can use one part while I work on the next.</p></details>
-        <details><summary>Is AI-written code good enough for a real business?</summary><p>It can be, when someone checks it. I test each part as it is built, including what happens when people type the wrong thing or lose their connection.</p></details>
-        <details><summary>Do I need a web app or a mobile app?</summary><p>Many ideas can start as a web app, because it works on phones and computers alike. If yours needs to live on the home screen, we start with mobile.</p></details>
-        <details><summary>I already started something with AI. Can you finish it?</summary><p>Send it over. I’ll look at what you have and tell you whether it is quicker to fix it or start fresh.</p></details>
-      </div>
+      <!-- TODO: these are sample details. The form sends to the address in the #email-link link. -->
+      <dl class="facts">
+        <div><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><dt>Email</dt><dd><a id="email-link" href="mailto:hello@example.com">hello@example.com</a></dd></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><dt>WhatsApp</dt><dd><a href="https://wa.me/12025550147">+1 (202) 555-0147</a></dd></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><dt>GitHub</dt><dd><a href="https://github.com/UmarQazi-dev">UmarQazi-dev</a></dd></div>
+      </dl>
+      <form id="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+        <label><span>Your name</span><input name="name" type="text" autocomplete="name" required></label>
+        <label><span>Your email</span><input name="email" type="email" autocomplete="email" required></label>
+        <label class="wide"><span>What do you need?</span><select name="kind"><option>Web app</option><option>Mobile app</option><option>Both</option><option>Not sure yet</option></select></label>
+        <label class="wide"><span>Your idea</span><textarea name="idea" rows="3" required></textarea></label>
+        <button class="btn btn-main wide" type="submit">Send my idea <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button>
+        <p class="wide" id="form-status" role="status"></p>
+      </form>
     </section>
   </main>
 
-  <footer id="contact">
-    <div class="wrap">
-      <div class="contact">
-        <div>
-          <h2>What should we build?</h2>
-          <p class="contact-intro">Send me a few lines about your idea: who it’s for and the one thing it must do. That’s enough to begin.</p>
-          <p class="contact-alt">Prefer to write directly?</p>
-          <!-- TODO: these are sample details. The form sends to the address in this email link. -->
-          <a id="email-link" href="mailto:hello@example.com">hello@example.com</a>
-          <a href="https://wa.me/12025550147">WhatsApp +1 (202) 555-0147</a>
-        </div>
-        <form id="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
-          <label>Your name<input name="name" type="text" autocomplete="name" required></label>
-          <label>Your email<input name="email" type="email" autocomplete="email" required></label>
-          <label>What do you need?
-            <select name="kind"><option>Web app</option><option>Mobile app</option><option>Both</option><option>Not sure yet</option></select>
-          </label>
-          <label>Your idea<textarea name="idea" rows="4" required></textarea></label>
-          <button class="btn btn-warm" type="submit">Send my idea</button>
-          <p id="form-status" role="status"></p>
-        </form>
-      </div>
-      <div class="legal"><span>Umar, vibe coding specialist</span><span>Web apps and mobile apps</span></div>
-    </div>
+  <footer class="wrap">
+    <a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 6v11a7 7 0 0 0 14 0V6" fill="none" stroke="url(#brand)" stroke-width="5.500" stroke-linecap="round"/></svg>Umar</a>
+    <span>Web apps and mobile apps</span>
+    <nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#examples">Examples</a><a href="#contact">Contact</a></nav>
+    <a class="round" href="#home" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
   </footer>
 </body>
 </html>
